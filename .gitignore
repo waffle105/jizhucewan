@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.buildenv/
+.packaging/
+build/
+dist/
+models/
+软件/
+样例影像/
+验证结果/
+*.dcm
+*.dicom
